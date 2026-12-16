@@ -33,12 +33,15 @@ There is an **oral defense with live coding**; a weak defense caps the grade. Th
 
 ## Progress
 - [x] Phase 0: setup (venv outside repo, `requirements.txt`, `default_rng(seed=42)`)
+  - [x] `.gitignore` (`.venv/`, `.ipynb_checkpoints/`, `__pycache__/`, `.DS_Store`) and `AI_DISCLOSURE.md` template
 - [x] Phase 1: dataset chosen, SQL written, CSV downloaded
 - [ ] Phase 2: datetime handling (task 2), in progress
   - [x] `to_datetime`, `WeekDay` column, `set_index('PostDate')`
   - [ ] fix path case: `queryresults.csv` → `QueryResults.csv`
   - [ ] drop `PostTypeId`, rename `NumPosts` → `Questions` (in pandas)
   - [ ] `sort_index`, duplicate count, `asfreq('D')` + missing count, `index.tz` check
+  - [x] fix kernel, then Restart & Run All (cell 1 has a stale `No module named 'numpy'` error)
+  - [ ] delete the empty trailing cell
 - [ ] Phase 3: missing values (mask known values on purpose, ffill vs time interpolation)
 - [ ] Phase 4: resampling (weekly/monthly, sum)
 - [ ] Phase 5: rolling stats (window = seasonal period, smoothing vs lag)
